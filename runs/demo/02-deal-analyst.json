@@ -1,0 +1,26 @@
+[
+  {
+    "id": "DI-001",
+    "implied_equity_eok": 1200.0,
+    "formula": "대가 / (지분율 / 100)",
+    "stage": "SPA 체결"
+  },
+  {
+    "id": "DI-002",
+    "implied_equity_eok": 420.0,
+    "formula": "대가 / (지분율 / 100)",
+    "stage": "종결"
+  },
+  {
+    "id": "DI-003",
+    "implied_equity_eok": null,
+    "formula": null,
+    "stage": "SPA 체결"
+  },
+  {
+    "id": "DI-004",
+    "implied_equity_eok": null,
+    "formula": null,
+    "stage": "투자 발표"
+  }
+]

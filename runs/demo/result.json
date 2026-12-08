@@ -1,0 +1,365 @@
+{
+  "dataset": "합성 시연 데이터 v1.0 (실재 거래 아님)",
+  "as_of": "2026-12-08",
+  "mode": "demo",
+  "model": null,
+  "executed_at_utc": "2026-12-08T06:58:29.482210+00:00",
+  "records": [
+    {
+      "id": "DI-001",
+      "target": "노스스타컴포넌츠",
+      "facts": {
+        "buyer": "아틀라스PE",
+        "seller": "창업주 측",
+        "investor_type": "PE",
+        "stake_pct": 65.0,
+        "consideration_eok": 780.0,
+        "stage": "SPA 체결",
+        "expected_close": "2027-01-20",
+        "closed_on": null,
+        "fund": "아틀라스 3호 블라인드펀드"
+      },
+      "evidence": {
+        "buyer": [
+          "S01",
+          "S02"
+        ],
+        "seller": [
+          "S01"
+        ],
+        "investor_type": [
+          "S01"
+        ],
+        "stake_pct": [
+          "S01"
+        ],
+        "consideration_eok": [
+          "S01"
+        ],
+        "stage": [
+          "S01",
+          "S02"
+        ],
+        "expected_close": [
+          "S01"
+        ],
+        "closed_on": [],
+        "fund": [
+          "S02"
+        ]
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-001",
+        "implied_equity_eok": 1200.0,
+        "formula": "대가 / (지분율 / 100)",
+        "stage": "SPA 체결"
+      },
+      "pe": {
+        "id": "DI-001",
+        "investor_type": "PE",
+        "buyer": "아틀라스PE",
+        "fund": "아틀라스 3호 블라인드펀드",
+        "follow_up": "펀드 약정액·집행액 확인"
+      },
+      "draft": {
+        "id": "DI-001",
+        "headline": "아틀라스PE, 노스스타컴포넌츠 SPA 체결",
+        "summary": "가상 시연 자료상 아틀라스PE가 노스스타컴포넌츠 지분 65% 관련 SPA 체결 단계에 있다. 지분 대가는 780억원다. 동일 주당 가격 가정의 단순 환산 전체 지분가치는 1,200억원이다. 종결 예정일은 2027-01-20이다. 투자 펀드는 아틀라스 3호 블라인드펀드다.",
+        "sources": [
+          "S01",
+          "S02"
+        ]
+      },
+      "review": {
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S01",
+          "type": "가상 계약 공시",
+          "date": "2026-12-07",
+          "text": "대상: 노스스타컴포넌츠\n매수인: 아틀라스PE\n매도인: 창업주 측\n투자자 유형: PE\n취득 지분율: 65\n지분 대가(억원): 780\n거래 단계: SPA 체결\n종결 예정일: 2027-01-20\n거래 종결일: 미공개"
+        },
+        {
+          "id": "S02",
+          "type": "가상 운용사 발표",
+          "date": "2026-12-07",
+          "text": "대상: 노스스타컴포넌츠\n매수인: 아틀라스PE\n투자 펀드: 아틀라스 3호 블라인드펀드\n거래 단계: SPA 체결"
+        }
+      ]
+    },
+    {
+      "id": "DI-002",
+      "target": "모자이크헬스",
+      "facts": {
+        "buyer": "브릿지헬스",
+        "seller": "기존 주주",
+        "investor_type": "SI",
+        "stake_pct": 100.0,
+        "consideration_eok": 420.0,
+        "stage": "종결",
+        "expected_close": null,
+        "closed_on": "2026-12-04",
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S03"
+        ],
+        "seller": [
+          "S03"
+        ],
+        "investor_type": [
+          "S03"
+        ],
+        "stake_pct": [
+          "S03"
+        ],
+        "consideration_eok": [
+          "S03"
+        ],
+        "stage": [
+          "S03"
+        ],
+        "expected_close": [],
+        "closed_on": [
+          "S03"
+        ],
+        "fund": []
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-002",
+        "implied_equity_eok": 420.0,
+        "formula": "대가 / (지분율 / 100)",
+        "stage": "종결"
+      },
+      "pe": {
+        "id": "DI-002",
+        "investor_type": "SI",
+        "buyer": "브릿지헬스",
+        "fund": null,
+        "follow_up": "전략적 인수 목적 확인"
+      },
+      "draft": {
+        "id": "DI-002",
+        "headline": "브릿지헬스, 모자이크헬스 종결",
+        "summary": "가상 시연 자료상 브릿지헬스가 모자이크헬스 지분 100% 관련 종결 단계에 있다. 지분 대가는 420억원다. 동일 주당 가격 가정의 단순 환산 전체 지분가치는 420억원이다. 거래 종결일은 2026-12-04이다.",
+        "sources": [
+          "S03"
+        ]
+      },
+      "review": {
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S03",
+          "type": "가상 거래 종결 발표",
+          "date": "2026-12-04",
+          "text": "대상: 모자이크헬스\n매수인: 브릿지헬스\n매도인: 기존 주주\n투자자 유형: SI\n취득 지분율: 100\n지분 대가(억원): 420\n거래 단계: 종결\n거래 종결일: 2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "DI-003",
+      "target": "리버스톤에너지",
+      "facts": {
+        "buyer": "세이블PE",
+        "seller": "창업주 측",
+        "investor_type": "PE",
+        "stake_pct": 55.0,
+        "consideration_eok": null,
+        "stage": "SPA 체결",
+        "expected_close": null,
+        "closed_on": null,
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S04",
+          "S05"
+        ],
+        "seller": [
+          "S04"
+        ],
+        "investor_type": [
+          "S04"
+        ],
+        "stake_pct": [
+          "S04",
+          "S05"
+        ],
+        "consideration_eok": [
+          "S04",
+          "S05"
+        ],
+        "stage": [
+          "S04",
+          "S05"
+        ],
+        "expected_close": [],
+        "closed_on": [],
+        "fund": []
+      },
+      "conflicts": [
+        {
+          "field": "consideration_eok",
+          "values": [
+            600.0,
+            720.0
+          ],
+          "sources": [
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "analysis": {
+        "id": "DI-003",
+        "implied_equity_eok": null,
+        "formula": null,
+        "stage": "SPA 체결"
+      },
+      "pe": {
+        "id": "DI-003",
+        "investor_type": "PE",
+        "buyer": "세이블PE",
+        "fund": null,
+        "follow_up": "투자 재원·펀드 확인"
+      },
+      "draft": {
+        "id": "DI-003",
+        "headline": "[보류] 리버스톤에너지, 원문 수치 충돌",
+        "summary": "가상 시연 자료 간 거래 대가가 상충한다. 단일 거래 금액과 환산 지분가치를 확정하지 않고 원문 정정 여부 확인을 요청한다.",
+        "sources": [
+          "S04",
+          "S05"
+        ]
+      },
+      "review": {
+        "verdict": "HOLD",
+        "issues": [
+          "consideration_eok 충돌: 600 / 720 [S04, S05]"
+        ]
+      },
+      "sources": [
+        {
+          "id": "S04",
+          "type": "가상 계약 공시 A",
+          "date": "2026-12-08",
+          "text": "대상: 리버스톤에너지\n매수인: 세이블PE\n매도인: 창업주 측\n투자자 유형: PE\n취득 지분율: 55\n지분 대가(억원): 600\n거래 단계: SPA 체결"
+        },
+        {
+          "id": "S05",
+          "type": "가상 계약 공시 B",
+          "date": "2026-12-08",
+          "text": "대상: 리버스톤에너지\n매수인: 세이블PE\n취득 지분율: 55\n지분 대가(억원): 720\n거래 단계: SPA 체결"
+        }
+      ]
+    },
+    {
+      "id": "DI-004",
+      "target": "에버그린로보틱스",
+      "facts": {
+        "buyer": "헤리티지파트너스",
+        "seller": null,
+        "investor_type": "PE",
+        "stake_pct": 20.0,
+        "consideration_eok": null,
+        "stage": "투자 발표",
+        "expected_close": null,
+        "closed_on": null,
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S06"
+        ],
+        "seller": [],
+        "investor_type": [
+          "S06"
+        ],
+        "stake_pct": [
+          "S06"
+        ],
+        "consideration_eok": [],
+        "stage": [
+          "S06"
+        ],
+        "expected_close": [],
+        "closed_on": [],
+        "fund": []
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-004",
+        "implied_equity_eok": null,
+        "formula": null,
+        "stage": "투자 발표"
+      },
+      "pe": {
+        "id": "DI-004",
+        "investor_type": "PE",
+        "buyer": "헤리티지파트너스",
+        "fund": null,
+        "follow_up": "투자 재원·펀드 확인"
+      },
+      "draft": {
+        "id": "DI-004",
+        "headline": "헤리티지파트너스, 에버그린로보틱스 투자 발표",
+        "summary": "가상 시연 자료상 헤리티지파트너스가 에버그린로보틱스 지분 20% 관련 투자 발표 단계에 있다. 지분 대가는 미공개다. 투자 펀드는 미공개다.",
+        "sources": [
+          "S06"
+        ]
+      },
+      "review": {
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S06",
+          "type": "가상 투자 발표",
+          "date": "2026-12-05",
+          "text": "대상: 에버그린로보틱스\n매수인: 헤리티지파트너스\n투자자 유형: PE\n취득 지분율: 20\n지분 대가(억원): 미공개\n거래 단계: 투자 발표\n투자 펀드: 미공개"
+        }
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "role": "01-researcher",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": 0.07
+    },
+    {
+      "role": "02-deal-analyst",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": 0.01
+    },
+    {
+      "role": "03-pe-analyst",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": 0.0
+    },
+    {
+      "role": "04-writer",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": 0.04
+    },
+    {
+      "role": "05-fact-checker",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": 0.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DI-001",
+    "investor_type": "PE",
+    "buyer": "아틀라스PE",
+    "fund": "아틀라스 3호 블라인드펀드",
+    "follow_up": "펀드 약정액·집행액 확인"
+  },
+  {
+    "id": "DI-002",
+    "investor_type": "SI",
+    "buyer": "브릿지헬스",
+    "fund": null,
+    "follow_up": "전략적 인수 목적 확인"
+  },
+  {
+    "id": "DI-003",
+    "investor_type": "PE",
+    "buyer": "세이블PE",
+    "fund": null,
+    "follow_up": "투자 재원·펀드 확인"
+  },
+  {
+    "id": "DI-004",
+    "investor_type": "PE",
+    "buyer": "헤리티지파트너스",
+    "fund": null,
+    "follow_up": "투자 재원·펀드 확인"
+  }
+]

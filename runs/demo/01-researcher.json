@@ -1,0 +1,178 @@
+[
+  {
+    "id": "DI-001",
+    "target": "노스스타컴포넌츠",
+    "facts": {
+      "buyer": "아틀라스PE",
+      "seller": "창업주 측",
+      "investor_type": "PE",
+      "stake_pct": 65.0,
+      "consideration_eok": 780.0,
+      "stage": "SPA 체결",
+      "expected_close": "2027-01-20",
+      "closed_on": null,
+      "fund": "아틀라스 3호 블라인드펀드"
+    },
+    "evidence": {
+      "buyer": [
+        "S01",
+        "S02"
+      ],
+      "seller": [
+        "S01"
+      ],
+      "investor_type": [
+        "S01"
+      ],
+      "stake_pct": [
+        "S01"
+      ],
+      "consideration_eok": [
+        "S01"
+      ],
+      "stage": [
+        "S01",
+        "S02"
+      ],
+      "expected_close": [
+        "S01"
+      ],
+      "closed_on": [],
+      "fund": [
+        "S02"
+      ]
+    },
+    "conflicts": []
+  },
+  {
+    "id": "DI-002",
+    "target": "모자이크헬스",
+    "facts": {
+      "buyer": "브릿지헬스",
+      "seller": "기존 주주",
+      "investor_type": "SI",
+      "stake_pct": 100.0,
+      "consideration_eok": 420.0,
+      "stage": "종결",
+      "expected_close": null,
+      "closed_on": "2026-12-04",
+      "fund": null
+    },
+    "evidence": {
+      "buyer": [
+        "S03"
+      ],
+      "seller": [
+        "S03"
+      ],
+      "investor_type": [
+        "S03"
+      ],
+      "stake_pct": [
+        "S03"
+      ],
+      "consideration_eok": [
+        "S03"
+      ],
+      "stage": [
+        "S03"
+      ],
+      "expected_close": [],
+      "closed_on": [
+        "S03"
+      ],
+      "fund": []
+    },
+    "conflicts": []
+  },
+  {
+    "id": "DI-003",
+    "target": "리버스톤에너지",
+    "facts": {
+      "buyer": "세이블PE",
+      "seller": "창업주 측",
+      "investor_type": "PE",
+      "stake_pct": 55.0,
+      "consideration_eok": null,
+      "stage": "SPA 체결",
+      "expected_close": null,
+      "closed_on": null,
+      "fund": null
+    },
+    "evidence": {
+      "buyer": [
+        "S04",
+        "S05"
+      ],
+      "seller": [
+        "S04"
+      ],
+      "investor_type": [
+        "S04"
+      ],
+      "stake_pct": [
+        "S04",
+        "S05"
+      ],
+      "consideration_eok": [
+        "S04",
+        "S05"
+      ],
+      "stage": [
+        "S04",
+        "S05"
+      ],
+      "expected_close": [],
+      "closed_on": [],
+      "fund": []
+    },
+    "conflicts": [
+      {
+        "field": "consideration_eok",
+        "values": [
+          600.0,
+          720.0
+        ],
+        "sources": [
+          "S04",
+          "S05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DI-004",
+    "target": "에버그린로보틱스",
+    "facts": {
+      "buyer": "헤리티지파트너스",
+      "seller": null,
+      "investor_type": "PE",
+      "stake_pct": 20.0,
+      "consideration_eok": null,
+      "stage": "투자 발표",
+      "expected_close": null,
+      "closed_on": null,
+      "fund": null
+    },
+    "evidence": {
+      "buyer": [
+        "S06"
+      ],
+      "seller": [],
+      "investor_type": [
+        "S06"
+      ],
+      "stake_pct": [
+        "S06"
+      ],
+      "consideration_eok": [],
+      "stage": [
+        "S06"
+      ],
+      "expected_close": [],
+      "closed_on": [],
+      "fund": []
+    },
+    "conflicts": []
+  }
+]
