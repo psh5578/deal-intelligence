@@ -1,0 +1,369 @@
+{
+  "dataset": "합성 시연 데이터 v1.0 (실재 거래 아님)",
+  "as_of": "2026-12-08",
+  "mode": "Codex 서브에이전트 순차 실행",
+  "model": "gpt-6.2-astra (총괄, 전문 역할은 상위 모델 상속)",
+  "executed_at_utc": "2026-12-08T07:33:16.290552+00:00",
+  "records": [
+    {
+      "id": "DI-001",
+      "target": "노스스타컴포넌츠",
+      "facts": {
+        "buyer": "아틀라스PE",
+        "seller": "창업주 측",
+        "investor_type": "PE",
+        "stake_pct": 65,
+        "consideration_eok": 780,
+        "stage": "SPA 체결",
+        "expected_close": "2027-01-20",
+        "closed_on": null,
+        "fund": "아틀라스 3호 블라인드펀드"
+      },
+      "evidence": {
+        "buyer": [
+          "S01",
+          "S02"
+        ],
+        "seller": [
+          "S01"
+        ],
+        "investor_type": [
+          "S01"
+        ],
+        "stake_pct": [
+          "S01"
+        ],
+        "consideration_eok": [
+          "S01"
+        ],
+        "stage": [
+          "S01",
+          "S02"
+        ],
+        "expected_close": [
+          "S01"
+        ],
+        "closed_on": [],
+        "fund": [
+          "S02"
+        ]
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-001",
+        "implied_equity_eok": 1200.0,
+        "formula": "대가 / (지분율 / 100)",
+        "stage": "SPA 체결"
+      },
+      "pe": {
+        "id": "DI-001",
+        "investor_type": "PE",
+        "buyer": "아틀라스PE",
+        "fund": "아틀라스 3호 블라인드펀드",
+        "follow_up": "펀드 약정액·집행액 확인"
+      },
+      "draft": {
+        "id": "DI-001",
+        "headline": "아틀라스PE, 노스스타컴포넌츠 지분 65% 인수 계약",
+        "summary": "가상 계약 공시(S01)에 따르면 아틀라스PE는 창업주 측으로부터 지분 65%를 780억 원에 인수하는 SPA를 체결했다. 동일한 주당 가격을 가정하면 전체 지분가치는 1,200억 원으로 단순 환산된다. 종결 예정일은 2027년 1월 20일이며 실제 종결일은 미공개다. 운용사 발표(S02)는 투자 펀드를 아틀라스 3호 블라인드펀드로 명시했다.",
+        "sources": [
+          "S01",
+          "S02"
+        ]
+      },
+      "review": {
+        "id": "DI-001",
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S01",
+          "type": "가상 계약 공시",
+          "date": "2026-12-07",
+          "text": "대상: 노스스타컴포넌츠\n매수인: 아틀라스PE\n매도인: 창업주 측\n투자자 유형: PE\n취득 지분율: 65\n지분 대가(억원): 780\n거래 단계: SPA 체결\n종결 예정일: 2027-01-20\n거래 종결일: 미공개"
+        },
+        {
+          "id": "S02",
+          "type": "가상 운용사 발표",
+          "date": "2026-12-07",
+          "text": "대상: 노스스타컴포넌츠\n매수인: 아틀라스PE\n투자 펀드: 아틀라스 3호 블라인드펀드\n거래 단계: SPA 체결"
+        }
+      ]
+    },
+    {
+      "id": "DI-002",
+      "target": "모자이크헬스",
+      "facts": {
+        "buyer": "브릿지헬스",
+        "seller": "기존 주주",
+        "investor_type": "SI",
+        "stake_pct": 100,
+        "consideration_eok": 420,
+        "stage": "종결",
+        "expected_close": null,
+        "closed_on": "2026-12-04",
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S03"
+        ],
+        "seller": [
+          "S03"
+        ],
+        "investor_type": [
+          "S03"
+        ],
+        "stake_pct": [
+          "S03"
+        ],
+        "consideration_eok": [
+          "S03"
+        ],
+        "stage": [
+          "S03"
+        ],
+        "expected_close": [],
+        "closed_on": [
+          "S03"
+        ],
+        "fund": []
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-002",
+        "implied_equity_eok": 420.0,
+        "formula": "대가 / (지분율 / 100)",
+        "stage": "종결"
+      },
+      "pe": {
+        "id": "DI-002",
+        "investor_type": "SI",
+        "buyer": "브릿지헬스",
+        "fund": null,
+        "follow_up": "전략적 인수 목적 확인"
+      },
+      "draft": {
+        "id": "DI-002",
+        "headline": "브릿지헬스, 모자이크헬스 지분 100% 인수 종결",
+        "summary": "가상 종결 발표(S03)에 따르면 전략적 투자자 브릿지헬스는 2026년 12월 4일 기존 주주로부터 모자이크헬스 지분 100%를 인수했다. 전체 지분의 인수 대가는 420억 원이다.",
+        "sources": [
+          "S03"
+        ]
+      },
+      "review": {
+        "id": "DI-002",
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S03",
+          "type": "가상 거래 종결 발표",
+          "date": "2026-12-04",
+          "text": "대상: 모자이크헬스\n매수인: 브릿지헬스\n매도인: 기존 주주\n투자자 유형: SI\n취득 지분율: 100\n지분 대가(억원): 420\n거래 단계: 종결\n거래 종결일: 2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "DI-003",
+      "target": "리버스톤에너지",
+      "facts": {
+        "buyer": "세이블PE",
+        "seller": "창업주 측",
+        "investor_type": "PE",
+        "stake_pct": 55,
+        "consideration_eok": null,
+        "stage": "SPA 체결",
+        "expected_close": null,
+        "closed_on": null,
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S04",
+          "S05"
+        ],
+        "seller": [
+          "S04"
+        ],
+        "investor_type": [
+          "S04"
+        ],
+        "stake_pct": [
+          "S04",
+          "S05"
+        ],
+        "consideration_eok": [
+          "S04",
+          "S05"
+        ],
+        "stage": [
+          "S04",
+          "S05"
+        ],
+        "expected_close": [],
+        "closed_on": [],
+        "fund": []
+      },
+      "conflicts": [
+        {
+          "field": "consideration_eok",
+          "values": [
+            600,
+            720
+          ],
+          "sources": [
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "analysis": {
+        "id": "DI-003",
+        "implied_equity_eok": null,
+        "formula": null,
+        "stage": "SPA 체결"
+      },
+      "pe": {
+        "id": "DI-003",
+        "investor_type": "PE",
+        "buyer": "세이블PE",
+        "fund": null,
+        "follow_up": "투자 재원·펀드 확인"
+      },
+      "draft": {
+        "id": "DI-003",
+        "headline": "[보류] 세이블PE의 리버스톤에너지 지분 55% 인수 계약, 대가 충돌",
+        "summary": "두 가상 공시는 세이블PE가 리버스톤에너지 지분 55% 인수 SPA를 체결했다고 밝혔다. 지분 대가는 S04에서 600억 원, S05에서 720억 원으로 서로 다르다. 정정 여부가 확인될 때까지 금액 확정과 전체 지분가치 환산, 브리핑 공개를 보류한다.",
+        "sources": [
+          "S04",
+          "S05"
+        ]
+      },
+      "review": {
+        "id": "DI-003",
+        "verdict": "HOLD",
+        "issues": [
+          "리버스톤에너지 지분 55%의 대가가 S04에는 600억 원, S05에는 720억 원으로 기재됐다. 정정 여부를 확인할 때까지 대가와 환산 전체 지분가치 확정 및 공개를 보류한다."
+        ]
+      },
+      "sources": [
+        {
+          "id": "S04",
+          "type": "가상 계약 공시 A",
+          "date": "2026-12-08",
+          "text": "대상: 리버스톤에너지\n매수인: 세이블PE\n매도인: 창업주 측\n투자자 유형: PE\n취득 지분율: 55\n지분 대가(억원): 600\n거래 단계: SPA 체결"
+        },
+        {
+          "id": "S05",
+          "type": "가상 계약 공시 B",
+          "date": "2026-12-08",
+          "text": "대상: 리버스톤에너지\n매수인: 세이블PE\n취득 지분율: 55\n지분 대가(억원): 720\n거래 단계: SPA 체결"
+        }
+      ]
+    },
+    {
+      "id": "DI-004",
+      "target": "에버그린로보틱스",
+      "facts": {
+        "buyer": "헤리티지파트너스",
+        "seller": null,
+        "investor_type": "PE",
+        "stake_pct": 20,
+        "consideration_eok": null,
+        "stage": "투자 발표",
+        "expected_close": null,
+        "closed_on": null,
+        "fund": null
+      },
+      "evidence": {
+        "buyer": [
+          "S06"
+        ],
+        "seller": [],
+        "investor_type": [
+          "S06"
+        ],
+        "stake_pct": [
+          "S06"
+        ],
+        "consideration_eok": [],
+        "stage": [
+          "S06"
+        ],
+        "expected_close": [],
+        "closed_on": [],
+        "fund": []
+      },
+      "conflicts": [],
+      "analysis": {
+        "id": "DI-004",
+        "implied_equity_eok": null,
+        "formula": null,
+        "stage": "투자 발표"
+      },
+      "pe": {
+        "id": "DI-004",
+        "investor_type": "PE",
+        "buyer": "헤리티지파트너스",
+        "fund": null,
+        "follow_up": "투자 재원·펀드 확인"
+      },
+      "draft": {
+        "id": "DI-004",
+        "headline": "헤리티지파트너스, 에버그린로보틱스 지분 20% 투자 발표",
+        "summary": "가상 투자 발표(S06)에 따르면 헤리티지파트너스의 투자 대상은 에버그린로보틱스 지분 20%다. 지분 대가가 미공개여서 전체 지분가치를 환산할 수 없다. 투자 재원과 펀드는 후속 확인 대상이다.",
+        "sources": [
+          "S06"
+        ]
+      },
+      "review": {
+        "id": "DI-004",
+        "verdict": "REVIEW",
+        "issues": []
+      },
+      "sources": [
+        {
+          "id": "S06",
+          "type": "가상 투자 발표",
+          "date": "2026-12-05",
+          "text": "대상: 에버그린로보틱스\n매수인: 헤리티지파트너스\n투자자 유형: PE\n취득 지분율: 20\n지분 대가(억원): 미공개\n거래 단계: 투자 발표\n투자 펀드: 미공개"
+        }
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "role": "01-researcher",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": null
+    },
+    {
+      "role": "02-deal-analyst",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": null
+    },
+    {
+      "role": "03-pe-analyst",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": null
+    },
+    {
+      "role": "04-writer",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": null
+    },
+    {
+      "role": "05-fact-checker",
+      "count": 4,
+      "status": "완료",
+      "elapsed_ms": null
+    }
+  ]
+}

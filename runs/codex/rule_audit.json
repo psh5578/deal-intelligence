@@ -1,0 +1,24 @@
+[
+  {
+    "id": "DI-001",
+    "verdict": "REVIEW",
+    "issues": []
+  },
+  {
+    "id": "DI-002",
+    "verdict": "REVIEW",
+    "issues": []
+  },
+  {
+    "id": "DI-003",
+    "verdict": "HOLD",
+    "issues": [
+      "consideration_eok 충돌: 600 / 720 [S04, S05]"
+    ]
+  },
+  {
+    "id": "DI-004",
+    "verdict": "REVIEW",
+    "issues": []
+  }
+]

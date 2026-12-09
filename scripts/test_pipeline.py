@@ -6,6 +6,12 @@ class PipelineTests(unittest.TestCase):
     def test_equity(self): self.assertEqual(byid(self.a)['DI-001']['implied_equity_eok'],1200)
     def test_conflict(self):
         self.assertIsNone(byid(self.r)['DI-003']['facts']['consideration_eok']); self.assertIsNone(byid(self.a)['DI-003']['implied_equity_eok']); self.assertEqual(byid(self.q)['DI-003']['verdict'],'HOLD')
+    def test_conflict_summary_requires_hold(self):
+        self.w[2]['summary'] = '거래 대가가 상충한다.'
+        review = byid(check(self.cases,self.r,self.a,self.p,self.w))['DI-003']
+        self.assertIn('보류 문구 누락', review['issues'])
+        self.assertIn('보류', write(self.r,self.a,self.p)[2]['summary'])
+
     def test_missing(self):
         self.assertIsNone(byid(self.p)['DI-004']['fund']); self.assertIsNone(byid(self.a)['DI-004']['implied_equity_eok'])
     def test_stage(self):
