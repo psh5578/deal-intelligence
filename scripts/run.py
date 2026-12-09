@@ -50,7 +50,9 @@ def write(rows,analysis,investors):
     for r in rows:
         f=r['facts']; i=r['id']; target=r['target']; ids=sorted(set(s for v in r['evidence'].values() for s in v)); buyer=f['buyer'] or '미공개 매수인'
         if r['conflicts']:
-            h=f'[보류] {target}, 원문 수치 충돌'; s='가상 시연 자료 간 거래 대가가 상충한다. 단일 거래 금액과 환산 지분가치를 확정하지 않고 원문 정정 여부 확인을 요청한다.'
+            fields = ', '.join(label for label, key in FIELDS.items() if any(c['field'] == key for c in r['conflicts']))
+            h=f'[보류] {target}, 원문 간 {fields} 충돌'
+            s=f'가상 자료의 {fields} 값이 서로 달라 브리핑을 보류한다. 원문 정정 여부를 확인해야 한다.'
         else:
             h=f'{buyer}, {target} {f["stage"] or "거래 검토"}'
             s=f'가상 시연 자료상 {buyer}가 {target} 지분 {fmt(f["stake_pct"])}% 관련 {f["stage"] or "거래"} 단계에 있다. 지분 대가는 {fmt(f["consideration_eok"])+"억원" if f["consideration_eok"] is not None else "미공개"}다.'
@@ -75,7 +77,7 @@ def check(cases,rows,analysis,investors,drafts):
         for conflict in t['conflicts']:
             issues.append(f'{conflict["field"]} 충돌: '+ ' / '.join(fmt(v) if isinstance(v,(int,float)) else str(v) for v in conflict['values'])+' ['+', '.join(conflict['sources'])+']')
         if sorted(set(w[i]['sources']))!=sorted(set(s for v in t['evidence'].values() for s in v)): issues.append('원문 ID 불일치')
-        if t['conflicts'] and '보류' not in w[i]['headline']: issues.append('보류 문구 누락')
+        if t['conflicts'] and any('보류' not in str(w[i][key]) for key in ('headline', 'summary')): issues.append('보류 문구 누락')
         if not isinstance(w[i]['summary'],str) or not w[i]['summary'].strip(): issues.append('빈 초안')
         out.append(dict(id=i,verdict='HOLD' if issues else 'REVIEW',issues=issues))
     return out

@@ -1,0 +1,6 @@
+[
+  {"id":"DI-001","verdict":"REVIEW","issues":[]},
+  {"id":"DI-002","verdict":"REVIEW","issues":[]},
+  {"id":"DI-003","verdict":"HOLD","issues":["리버스톤에너지 지분 55%의 대가가 S04에는 600억 원, S05에는 720억 원으로 기재됐다. 정정 여부를 확인할 때까지 대가와 환산 전체 지분가치 확정 및 공개를 보류한다."]},
+  {"id":"DI-004","verdict":"REVIEW","issues":[]}
+]
